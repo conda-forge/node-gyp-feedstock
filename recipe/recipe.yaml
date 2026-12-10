@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: node-gyp
-  version: "13.1.0"
+  version: "13.2.0"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/${{ name }}/-/${{ name }}-${{ version }}.tgz
-  sha256: 15663ca4944844139023390f057e86f1897d855959ea7e96f151d4873be8c71f
+  sha256: 737c31b6a9f3ec5e422af22790e159d80ea5be91f2b199ed632c3dafc8b9885b
 
 build:
   number: 0
